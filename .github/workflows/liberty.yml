@@ -1,7 +1,7 @@
-Test ambiente macOS
+name: Test ambiente macOS
 
 # Si avvia a mano dal tab Actions, premendo "Run workflow".
-on:name
+on:
   workflow_dispatch:
 
 jobs:
